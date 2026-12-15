@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://comme478-ui.github.io/sitemap.xml
