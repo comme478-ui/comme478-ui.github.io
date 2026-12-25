@@ -1,9 +1,46 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://comme478-ui.github.io/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-og-exterior.jpg</image:loc>
+      <image:title>꼼므헤어 매장 외관과 COMME HAIR 간판</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-20261226-gaile-downperm-front.jpg</image:loc>
+      <image:title>이천 남자 가일컷 전체 다운펌</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-20261226-deepblack-slick-front.jpg</image:loc>
+      <image:title>이천 남자 딥블랙 슬릭백 세미웨트</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-20261226-seethrough-dandy.jpg</image:loc>
+      <image:title>이천 남자 시스루 댄디컷</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-20261225-midbob-layered.jpg</image:loc>
+      <image:title>여자 중단발 레이어드컷</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-20261224-fillers-fade.jpg</image:loc>
+      <image:title>이천 남자 필러스컷·페이드컷</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-20261221-midbob-hush.jpg</image:loc>
+      <image:title>여자 중단발 허쉬 레이어드</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-space-interior.jpg</image:loc>
+      <image:title>꼼므헤어 매장 내부</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-space-exterior.jpg</image:loc>
+      <image:title>꼼므헤어 매장 외관 야경</image:title>
+    </image:image>
   </url>
 </urlset>
