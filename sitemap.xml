@@ -3,12 +3,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://comme478-ui.github.io/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://comme478-ui.github.io/assets/w-og-exterior.jpg</image:loc>
       <image:title>꼼므헤어 매장 외관과 COMME HAIR 간판</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-20261228-garma-downperm-front.jpg</image:loc>
+      <image:title>이천 남자 가르마펌 옆머리 다운펌 정면</image:title>
     </image:image>
     <image:image>
       <image:loc>https://comme478-ui.github.io/assets/w-look-20261227-midbob-layered-front.jpg</image:loc>
