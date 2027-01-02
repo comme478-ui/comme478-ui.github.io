@@ -12,35 +12,15 @@
     </image:image>
     <image:image>
       <image:loc>https://comme478-ui.github.io/assets/w-look-20270102-midbob-layered-angle.jpg</image:loc>
-      <image:title>이천여자머리 중단발 레이어드컷 왼쪽 3/4</image:title>
+      <image:title>이천여자머리 중단발 레이어드컷 앞사선</image:title>
     </image:image>
     <image:image>
       <image:loc>https://comme478-ui.github.io/assets/w-look-20270101-fillers-fade-left.jpg</image:loc>
-      <image:title>이천남자머리 필러스컷 페이드컷 왼쪽 3/4</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://comme478-ui.github.io/assets/w-look-20261231-midbob-hush-side.jpg</image:loc>
-      <image:title>이천여자머리 중단발 레이어드 허쉬컷 옆모습</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://comme478-ui.github.io/assets/w-look-20261230-fillers-fade-angle.jpg</image:loc>
-      <image:title>이천남자머리 필러스컷 페이드컷 옆모습</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://comme478-ui.github.io/assets/w-look-20261229-garma-downperm-side.jpg</image:loc>
-      <image:title>이천 남자 가르마펌 옆머리 다운펌 옆모습</image:title>
+      <image:title>이천남자머리 필러스컷 페이드컷 앞사선</image:title>
     </image:image>
     <image:image>
       <image:loc>https://comme478-ui.github.io/assets/w-look-20261228-garma-downperm-front.jpg</image:loc>
       <image:title>이천 남자 가르마펌 옆머리 다운펌 정면</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://comme478-ui.github.io/assets/w-look-20261227-midbob-layered-front.jpg</image:loc>
-      <image:title>이천 여자 중단발 레이어드컷 시스루뱅 정면</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://comme478-ui.github.io/assets/w-look-20261226-fillers-fade-side.jpg</image:loc>
-      <image:title>이천남자머리 필러스컷 페이드컷 측면</image:title>
     </image:image>
     <image:image>
       <image:loc>https://comme478-ui.github.io/assets/w-look-20261226-gaile-downperm-front.jpg</image:loc>
@@ -55,16 +35,52 @@
       <image:title>이천 남자 시스루 댄디컷</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://comme478-ui.github.io/assets/w-look-20261225-midbob-layered.jpg</image:loc>
-      <image:title>여자 중단발 레이어드컷</image:title>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-black-layered.jpg</image:loc>
+      <image:title>블랙 페이스라인 레이어드컷</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://comme478-ui.github.io/assets/w-look-20261224-fillers-fade.jpg</image:loc>
-      <image:title>이천 남자 필러스컷·페이드컷</image:title>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-men-az.jpg</image:loc>
+      <image:title>남자 내추럴 애즈펌</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://comme478-ui.github.io/assets/w-look-20261221-midbob-hush.jpg</image:loc>
-      <image:title>여자 중단발 허쉬 레이어드</image:title>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-wet-hush.jpg</image:loc>
+      <image:title>웻 텍스처 허쉬 레이어드컷</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-men-fade-crop.jpg</image:loc>
+      <image:title>남자 하이 페이드 크롭컷</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-blonde-layered.jpg</image:loc>
+      <image:title>블론드 디자인컬러 레이어드컷</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-1215-01-fade-side.jpg</image:loc>
+      <image:title>남자 슬림 페이드컷</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-hippie-front.jpg</image:loc>
+      <image:title>여자 히피펌</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-1218-01-regent-gaile.jpg</image:loc>
+      <image:title>필러스컷·크리드컷 아이롱 다운펌</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-hush-side.jpg</image:loc>
+      <image:title>사이드 허쉬 레이어드컷</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-look-long-layered.jpg</image:loc>
+      <image:title>롱 레이어드컷</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-1221-01-midbob.jpg</image:loc>
+      <image:title>중단발 레이어드컷</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://comme478-ui.github.io/assets/w-1216-01-jelly-hippie.jpg</image:loc>
+      <image:title>여자 히피 젤리펌</image:title>
     </image:image>
     <image:image>
       <image:loc>https://comme478-ui.github.io/assets/w-space-interior.jpg</image:loc>
